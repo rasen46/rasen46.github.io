@@ -1,0 +1,11 @@
+{
+    "name": "Eagler 1.12",
+    "description": "minecraft 1.12.2",
+    "author": "Eaglercraft team",
+
+    "data": {
+        "redirect": "https://rasen46.github.io/buh/mc1.12/",
+        "ai-disclosure": false,
+        "photosensitivity": false
+    }
+}

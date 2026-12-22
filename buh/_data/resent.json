@@ -1,0 +1,11 @@
+{
+    "name": "Resent client",
+    "description": "minecraft 1.8 client",
+    "author": "Resent team",
+
+    "data": {
+        "redirect": "https://rasen46.github.io/buh/resent/",
+        "ai-disclosure": false,
+        "photosensitivity": false
+    }
+}

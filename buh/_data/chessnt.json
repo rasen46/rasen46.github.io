@@ -1,0 +1,11 @@
+{
+    "name": "Chessnt",
+    "description": "i love chess ❤️",
+    "author": "kapuka101",
+
+    "data": {
+        "redirect": "https://rasen46.github.io/buh/chessnt/",
+        "ai-disclosure": true,
+        "photosensitivity": true
+    }
+}

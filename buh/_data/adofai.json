@@ -1,0 +1,11 @@
+{
+    "name": "ADOFAI",
+    "description": "fire and water ball rythmn game",
+    "author": "rasen46",
+
+    "data": {
+        "redirect": "https://rasen46.github.io/buh/adofai/",
+        "ai-disclosure": false,
+        "photosensitivity": false
+    }
+}

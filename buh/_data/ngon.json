@@ -1,0 +1,11 @@
+{
+    "name": "Ngon",
+    "description": "robot platforming game where u kill shapes",
+    "author": "Ngon team",
+
+    "data": {
+        "redirect": "https://rasen46.github.io/buh/ngon/",
+        "ai-disclosure": false,
+        "photosensitivity": true
+    }
+}

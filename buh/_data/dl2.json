@@ -1,0 +1,11 @@
+{
+    "name": "DEAD-LINE II",
+    "description": "2d shooty game but newer",
+    "author": "kapuka101",
+
+    "data": {
+        "redirect": "https://rasen46.github.io/buh/deadline2/",
+        "ai-disclosure": true,
+        "photosensitivity": true
+    }
+}
