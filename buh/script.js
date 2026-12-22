@@ -17,9 +17,9 @@ function createPanel(id, game) {
 	img.alt = '';
 	img.onerror = () => {
 		img.onerror = null;
-		img.src = './_img/placeholder.png';
+		img.src = '/buh/_img/placeholder.png';
 	};
-	img.src = `./_img/gameicos/${id}.png`;
+	img.src = `/buh/_img/gameicos/${id}.png`;
 
 	const warnings = [];
 	if (game.data['ai-disclosure']) warnings.push('AI');
@@ -49,9 +49,9 @@ async function getJSON(url) {
 }
 
 async function load() {
-	const ids = await getJSON('./_data/index.json');
+	const ids = await getJSON('/buh/_data/index.json');
 	const results = await Promise.allSettled(
-		ids.map(async id => createPanel(id, await getJSON(`./_data/${id}.json`)))
+		ids.map(async id => createPanel(id, await getJSON(`/buh/_data/${id}.json`)))
 	);
 
 	panels.replaceChildren();
