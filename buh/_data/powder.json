@@ -1,0 +1,12 @@
+{
+    "name": "The Powder Toy",
+    "description": "uh powdery stuff yeah",
+    "author": "Powder Toy team",
+    "tab": "games",
+
+    "data": {
+        "redirect": "https://rasen46.github.io/buh/powder/",
+        "ai-disclosure": false,
+        "photosensitivity": true
+    }
+}

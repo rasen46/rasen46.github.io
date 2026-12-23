@@ -5,7 +5,8 @@
 	--panel-bg: #ffffff;
 	--ink: #20252b;
 	--line: #d7dde4;
-	--accent: #4f7cff;
+	--accent: rgb(163, 163, 163);
+	--accent-active: rgb(119, 119, 119);
 	--radius: 4px;
 }
 * {
@@ -113,7 +114,7 @@ header {
 	border-radius: var(--radius);
 }
 .panel:hover {
-	border-color: rgb(163, 163, 163);
+	border-color: var(--accent);
 }
 .inner-panel {
 	flex: 1;
@@ -170,6 +171,48 @@ header {
 }
 .open:hover {
 	background: rgb(129, 173, 129);
+}
+
+.content {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	min-height: 0;
+}
+.content .panels {
+	flex: 1;
+}
+.tabs {
+	display: flex;
+	gap: 10px;
+	padding-bottom: 8px;
+	border-bottom: 2px solid var(--line);
+}
+.tabs button {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	width: 100px;
+	height: 35px;
+	padding: 3px;
+	font: inherit;
+	color: var(--ink);
+	background: var(--panel-bg);
+	border: 2px solid var(--line);
+	border-radius: var(--radius);
+	cursor: pointer;
+}
+.tabs button img {
+	width: auto;
+	height: 20px;
+	object-fit: cover;
+}
+.tabs button:hover {
+	border-color: var(--accent);
+}
+.tabs button.active {
+	border-color: var(--accent-active);
 }
 
 @media (max-width: 800px) {

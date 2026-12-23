@@ -1,5 +1,8 @@
 const panels = document.querySelector('.panels');
 const search = document.querySelector('#search');
+const tabs = document.querySelectorAll('.tabs button');
+
+let currentTab = 'games';
 
 function make(tag, className, text) {
 	const el = document.createElement(tag);
@@ -28,7 +31,8 @@ function createPanel(id, game) {
 	const footer = make('div', 'panel-footer');
 	const warning = make('p', 'warning', warnings.length ? `CONTAINS: ${warnings.join(', ')}` : '');
 	const open = make('a', 'open', 'open ▷');
-	open.href = game.data.redirect; // clicking goes here
+	open.href = game.data.redirect;
+	panel.dataset.tab = game.tab || 'games';
 	footer.append(warning, open);
 
 	inner.append(
@@ -68,4 +72,23 @@ search.addEventListener('input', () => {
 	}
 });
 
-load().catch(console.error);
+function filterPanels() {
+	const query = search.value.toLowerCase();
+	for (const panel of panels.children) {
+		const matches = panel.dataset.tab === currentTab
+			&& panel.textContent.toLowerCase().includes(query);
+		panel.style.display = matches ? '' : 'none';
+	}
+}
+
+for (const button of tabs) {
+	button.addEventListener('click', () => {
+		currentTab = button.dataset.tab;
+		tabs.forEach(b => b.classList.toggle('active', b === button));
+		filterPanels();
+	});
+}
+
+search.addEventListener('input', filterPanels);
+
+load().then(filterPanels).catch(console.error);

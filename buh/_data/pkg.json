@@ -1,0 +1,12 @@
+{
+    "name": "Scratch exporter",
+    "description": "exports scratch projects to an unrestricted application (v3.14.0)",
+    "author": "Turbowarp team",
+    "tab": "tools",
+
+    "data": {
+        "redirect": "https://rasen46.github.io/buh/packager/",
+        "ai-disclosure": false,
+        "photosensitivity": false
+    }
+}
